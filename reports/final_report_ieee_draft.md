@@ -1,8 +1,10 @@
 ---
-status: active-draft
-scope: team-repo deliverable drafting
+status: superseded
+scope: team-repo report draft
 owner: Team 13
-canonical: true
+canonical: false
+updated: 2026-12-01
+superseded_by: ../deliverables/SmartGridBench_Final_Paper.pdf
 ---
 
 # IEEE Class Final Report Draft

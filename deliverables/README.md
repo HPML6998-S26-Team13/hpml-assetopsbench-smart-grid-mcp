@@ -1,22 +1,33 @@
+---
+type: index
+status: canonical-index
+scope: team-repo CourseWorks deliverables
+owner: Team 13
+canonical: true
+updated: 2026-12-01
+---
+
 # CourseWorks Deliverables
 
 This directory holds the final files intended for the COMS E6998 CourseWorks submission.
 
-> **Status note 2026-05-10 23:54 EDT:** the presentation PPTX and
-> PDF listed below are the final CourseWorks presentation artifacts. The IEEE
-> final report PDF listed below is also current.
+> The report and presentation were submitted through CourseWorks on May 10,
+> 2026; the package closeout is recorded in Team 13 issue #192.
 
 ## Contents
 
-- `SmartGridBench-Final-Presentation.pptx` — final presentation deck source.
-- `SmartGridBench-Final-Presentation.pdf` — final presentation PDF export.
-- `SmartGridBench_Final_Paper.pdf` — IEEE-format final report.
-- `archive/` — superseded Team13-named exports from the earlier PR #202 package,
-  retained for traceability only.
+- [`SmartGridBench-Final-Presentation.pptx`](SmartGridBench-Final-Presentation.pptx) — final presentation deck source.
+- [`SmartGridBench-Final-Presentation.pdf`](SmartGridBench-Final-Presentation.pdf) — final presentation PDF export.
+- [`SmartGridBench_Final_Paper.pdf`](SmartGridBench_Final_Paper.pdf) — IEEE-format final report.
+- [`archive/README.md`](archive/README.md) — superseded Team 13-named exports
+  from the earlier PR #202 package, retained for traceability.
 
 ## Provenance and regeneration
 
-Each artifact is a one-shot export from a separately versioned source. Re-export after content changes; CourseWorks reviewers should treat the PDFs as exports of the listed sources at the export time below, not as independently authored documents.
+Each artifact is a one-shot export from a separately versioned source. These
+are the exports retained in the team repository; the CourseWorks package
+closeout is recorded in issue #192. Do not infer byte identity with separate
+class or live-presentation copies from the submission record alone.
 
 ### `SmartGridBench-Final-Presentation.pptx`
 
@@ -28,20 +39,20 @@ Final one-shot export from the PPTX above. To regenerate after a PPTX content ch
 
 1. Open `SmartGridBench-Final-Presentation.pptx` in PowerPoint (or Keynote, or LibreOffice Impress).
 2. File -> Export -> PDF -> 16:9 widescreen, embed fonts, "best for printing" quality.
-3. Save over `SmartGridBench-Final-Presentation.pdf` in this directory.
-4. Verify with `pdftotext deliverables/SmartGridBench-Final-Presentation.pdf - | grep -E "scenario|36 |61 "` that any scenario-count claims match `README.md` and `docs/final_presentation_deck.md`.
+3. Save the new export in a separate working directory. Keep the May 10 copy intact.
+4. Verify with `pdftotext path/to/new-export.pdf - | grep -E "scenario|36 |61 "` that any scenario-count claims match `README.md` and `docs/final_presentation_deck.md`.
 
 A scriptable PPTX → PDF conversion via LibreOffice headless mode is available on systems with `soffice` installed:
 
 ```bash
-soffice --headless --convert-to pdf --outdir deliverables/ deliverables/SmartGridBench-Final-Presentation.pptx
+soffice --headless --convert-to pdf --outdir path/to/working-directory deliverables/SmartGridBench-Final-Presentation.pptx
 ```
 
 The output may differ slightly from PowerPoint's native exporter (font fallback, slide-master rendering); for the submitted artifact prefer the PowerPoint export path above.
 
 ### `SmartGridBench_Final_Paper.pdf`
 
-Built from an IEEE LaTeX source maintained outside this repo by the release owner. To regenerate, the release owner re-runs `pdflatex` (twice, for refs) on the source and copies the resulting `main.pdf` over `deliverables/SmartGridBench_Final_Paper.pdf` in this directory.
+Built from an IEEE LaTeX source maintained outside this repo by the release owner. To regenerate, the release owner re-runs `pdflatex` (twice, for refs) on the source and keeps the resulting `main.pdf` beside that build for comparison with the archived export.
 
 Verify the resulting PDF (run from the repo root):
 
@@ -51,6 +62,18 @@ pdftotext deliverables/SmartGridBench_Final_Paper.pdf - | grep -iE "claude|codex
 ```
 
 The AI-disclosure block must list Claude and Codex only (no ChatGPT). Page count should be within the IEEE class submission limit; verify with `pdfinfo` after each recompile (the literal page count rotates per .tex revision).
+
+### CourseWorks record
+
+The May 10 closeout record reports that the final report and presentation PDFs,
+public GitHub URL, and W&B dashboard URL were submitted through CourseWorks.
+This directory preserves the final report and presentation exports held in the
+team repository. Do not substitute a later or differently rendered file for an
+existing submitted artifact.
+
+The archived PR #202 exports are listed in
+[`archive/README.md`](archive/README.md). They are not the final CourseWorks
+submission files.
 
 ## Submission checklist
 

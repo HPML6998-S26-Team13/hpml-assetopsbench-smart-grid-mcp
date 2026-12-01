@@ -31,7 +31,7 @@ profiling/
 - **Scripts must be reproducible** — they take explicit output paths, not hardcoded filenames, so the same wrapper can be driven from different run contexts (Slurm, interactive, CI).
 - **Each profiling run should also log a summary** — the profiling trace answers "where did time go?", the benchmark summary answers "how fast was it overall?". Both are needed for the paper. For benchmark runs this pairs with the canonical `benchmarks/cell_<X>/raw/<run-id>/meta.json` + `latencies.jsonl` emitted by `scripts/run_experiment.sh`.
 - **Profiling runs belong on a compute node.** `nvidia-smi` and `nsys` are only available on compute nodes. Never run these from the login node (see [../docs/insomnia_runbook.md](../docs/insomnia_runbook.md)).
-- **A6000 for development, H100 only for final scaling comparisons.** See [../docs/compute_plan.md](../docs/compute_plan.md).
+- **A6000 for development, H100 only for final scaling comparisons.** See [../docs/archive/compute_plan.md](../docs/archive/compute_plan.md).
 
 ## Pick the right tool
 

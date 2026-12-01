@@ -18,7 +18,7 @@ scope: team-repo
 *Archived: 2026-05-05 — Lane 2 INT8/KV optimization phase complete; #29 and #30 closed. Cell C optimization bundle final answers now live in `docs/experiment_matrix.md` and `docs/experiment1_capture_plan.md`. Cell D revival hint preserved as a side-note in `Final_Project/notes/Notes.md` (personal repo).*
 
 Defensible answer to "what optimizations does Cell C bundle?" The Experiment 1
-capture plan ([`experiment1_capture_plan.md`](experiment1_capture_plan.md)) calls out three
+capture plan ([`experiment1_capture_plan.md`](../experiment1_capture_plan.md)) calls out three
 optimization tasks that feed Cell C:
 
 - `#29` INT8 quantization
@@ -141,7 +141,7 @@ So **the INT8 serving path works on Insomnia A6000** with the canonical RedHatAI
 
 ### Why not a bigger sweep
 
-The plan ([`experiment1_capture_plan.md`](experiment1_capture_plan.md)) calls for a "small targeted sweep, not a broad sweep." We picked two knobs with strong a-priori reasoning (prefix caching matches the workload shape; fp8 KV is well-validated on Llama-3.1-8B-class models when the kernel path supports it). A broader sweep (block_size, max-num-seqs, max-num-batched-tokens) would consume 5+ smoke runs and produce no material difference for our single-stream workload.
+The plan ([`experiment1_capture_plan.md`](../experiment1_capture_plan.md)) calls for a "small targeted sweep, not a broad sweep." We picked two knobs with strong a-priori reasoning (prefix caching matches the workload shape; fp8 KV is well-validated on Llama-3.1-8B-class models when the kernel path supports it). A broader sweep (block_size, max-num-seqs, max-num-batched-tokens) would consume 5+ smoke runs and produce no material difference for our single-stream workload.
 
 ### Smoke result (Slurm `8979532`)
 

@@ -120,6 +120,7 @@ scripts/check_kb_frontmatter.py
 scripts/check_main_push.py
 scripts/check_mirror_equality.py
 scripts/check_pm_format.py
+scripts/check_regroup_window.py
 scripts/compact_logs.py
 scripts/pm_audit.py
 scripts/repo_map

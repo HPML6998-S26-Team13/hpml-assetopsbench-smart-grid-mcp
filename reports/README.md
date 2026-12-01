@@ -1,49 +1,53 @@
 ---
+type: index
 status: canonical-index
-scope: team-repo
+scope: team-repo report artifacts
 owner: Team 13
 canonical: true
+updated: 2026-12-01
 ---
 
 # reports/
 
-*Last updated: 2026-05-26*
+This directory indexes frozen proposal, midpoint, and conference-paper exports,
+the current statistical-realism report, and a superseded IEEE report draft.
+Submitted or emailed PDFs are historical records; do not replace them in place.
+CourseWorks final report and presentation artifacts live in
+[`../deliverables/`](../deliverables/README.md). Living documentation and source
+material live in [`../docs/`](../docs/); historical planning records live in
+[`../planning/archive/`](../planning/archive/).
 
-Frozen deliverables and current rendered drafts - PDFs and PPTXs that have been
-submitted, emailed, or otherwise "shipped" should not be edited after the fact.
-Files marked `*_draft.*` at the top level are active working cuts until they are
-replaced by a final shipped artifact or invalidated. Living documentation
-(domain guides, architecture, setup) lives in [../docs/](../docs/); historical
-planning records live in [../planning/archive/](../planning/archive/). This
-directory is for durable rendered outputs, not source-of-truth prose.
+## Submitted and shared reports
 
-## Current Deliverables and Active Drafts
-
-| File | Date | What it is |
+| File | Date and format | Status and provenance |
 |---|---|---|
-| `2026-04-02_proposal.pdf` | Apr 2, 2026 | Team 13 research proposal (MCP standardization + Smart Grid scenario generation), emailed to mentor Dr. Dhaval Patel. A frozen cut from the team Overleaf project. |
-| `2026-04-06_midpoint_submission.pdf` | Apr 6, 2026 | HPML mid-point report submitted to Courseworks. 5 slides: title, project summary, current progress, work in progress, blockers and limitations. |
+| [`2026-04-02_proposal.pdf`](2026-04-02_proposal.pdf) | Apr 2, 2026 · PDF, 6 pages | Team 13 research proposal, frozen from the team Overleaf project and emailed to mentor Dr. Dhaval Patel. |
+| [`2026-04-06_midpoint_submission.pdf`](2026-04-06_midpoint_submission.pdf) | Apr 6, 2026 · PDF, 5 pages | HPML midpoint report submitted through CourseWorks. |
+| [`SmartOpsBench_NeurIPS_2026.pdf`](SmartOpsBench_NeurIPS_2026.pdf) | May 7, 2026 · PDF, 16 pages | NeurIPS 2026 paper submission. The submission was not selected; the submitted PDF is preserved unchanged. |
+
+SmartGridBench was submitted to arXiv on 2026-11-30 (temporary number
+`submit/8422708`). A public identifier has yet to be assigned.
+The submission source package is maintained outside this directory.
+
+## Current report and drafts
+
+| File | Status | Notes |
+|---|---|---|
+| [`realism_statistical_v1.md`](realism_statistical_v1.md) | Current baseline report | 5 of 27 statistical-realism checks passed. The report itself labels the evidence directional and pre-tuning; this is not a full realism pass. See its [JSON results](realism_statistical_v1.json) and [`../docs/dga_realism_statistical_validation.md`](../docs/dga_realism_statistical_validation.md). |
+| [`realism_statistical_v0.md`](realism_statistical_v0.md) | Superseded | Earlier synthetic-only report; superseded by v1 and retained for comparison. |
+| [`final_report_ieee_draft.md`](final_report_ieee_draft.md) | Superseded draft | May 3 Markdown back-port draft. The final IEEE report was submitted as `../deliverables/SmartGridBench_Final_Paper.pdf`; this draft is not the submitted report. |
 
 ## Archive
 
-`archive/` holds superseded or invalid local draft artifacts that were replaced by later deliverables. It is not for current working exports. Kept for provenance and in case a reviewer needs to trace how the project evolved:
-
-| File | Superseded by |
-|---|---|
-| `archive/2026-04-01_proposal_draft.pdf` | `2026-04-02_proposal.pdf` |
-| `archive/2026-04-02_midpoint_draft.pdf` | `2026-04-06_midpoint_submission.pdf` |
-| `archive/2026-04-02_midpoint_draft.pptx` | `2026-04-06_midpoint_submission.pdf` |
-| `archive/2026-05-03_final_presentation_smartgridbench_draft.pptx` | Superseded/invalidated after final CourseWorks submission; retained for May 3 deck-build provenance only. |
-
-## Build Notes
-
-| Artifact | Build note |
-|---|---|
-| `archive/2026-05-03_final_presentation_smartgridbench_draft.pptx` | [build_notes/2026-05-03_final_presentation_smartgridbench_build.md](build_notes/2026-05-03_final_presentation_smartgridbench_build.md) |
+[`archive/README.md`](archive/README.md) inventories superseded proposal,
+midpoint, and presentation drafts. [`build_notes/README.md`](build_notes/README.md)
+indexes the presentation draft's provenance record.
 
 ## Conventions
 
-- **Naming:** `YYYY-MM-DD_<what>.<ext>` — date-prefixed so `ls` orders them chronologically.
-- **No edits after the fact.** If a shipped deliverable needs a correction, create a new dated file — don't overwrite history. Files ending `*_draft.*` may be edited until replaced by a final shipped artifact.
-- **Active drafts stay at the top level** while they are the current working cut. Move them to `archive/` only after they are superseded or invalidated.
-- **Source files (LaTeX, Markdown, Keynote) live elsewhere** - [../docs/data_pipeline.tex](../docs/data_pipeline.tex) for paper-ready LaTeX sections, [../planning/archive/mid_report_slides.md](../planning/archive/mid_report_slides.md) for the archived midpoint slide source. `reports/` only holds the rendered outputs.
+- Preserve submitted and emailed artifacts byte-for-byte; corrections get a new,
+  dated artifact.
+- Keep current working drafts at the top level. Move superseded drafts into
+  `archive/` only when their replacement is established.
+- Source files and reproducibility notes belong in their source directories,
+  not beside frozen rendered exports.

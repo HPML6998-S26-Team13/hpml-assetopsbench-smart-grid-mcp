@@ -333,7 +333,7 @@ No results from this work are reported in this repository yet.
 
 ### Preprint
 
-An arXiv preprint is planned and has not been posted. This README will link it once it is available.
+The NeurIPS-based arXiv v1 was submitted to arXiv on 2026-11-30 under temporary submission number `submit/8422708`. No public arXiv identifier or URL is available yet; this README will link the preprint after it is indexed.
 
 ### Errata
 
@@ -417,7 +417,7 @@ An arXiv preprint is planned and has not been posted. This README will link it o
 | Sun May 10 | CourseWorks final report and package submitted |
 | Mon May 11 | IBM AssetOpsBench PR #292 opened |
 | Sep 2026 | NeurIPS submission not accepted; revised manuscript submitted for double-blind review |
-| Pending | arXiv preprint (not yet posted) |
+| Nov 30, 2026 | NeurIPS-based arXiv v1 submitted to arXiv (temporary submission number `submit/8422708`; no public identifier or URL yet) |
 
 ### References and Resources
 
@@ -455,7 +455,7 @@ If citing the course project, use the final report:
 
 > A. Bhandari, A. Fan, T. Rathod, and W. A. Xin. "SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations." COMS E6998 High Performance Machine Learning Final Project, Columbia University, Spring 2026.
 
-A preprint citation will be added once it is posted.
+A preprint citation and public link will be added once arXiv indexes the paper and assigns a public identifier.
 
 ### Contact
 
