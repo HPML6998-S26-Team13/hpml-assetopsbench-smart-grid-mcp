@@ -3,6 +3,8 @@ status: canonical-index
 scope: team-repo
 owner: Team 13
 canonical: true
+purpose: Identify the processed transformer tables that tool and scenario developers should use.
+workflow: data-preparation
 ---
 
 # data/processed/

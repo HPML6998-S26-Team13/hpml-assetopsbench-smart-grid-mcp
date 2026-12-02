@@ -7,6 +7,8 @@ created: 2026-04-29
 updated: 2026-05-11
 owner: Team 13
 scope: team-repo
+purpose: Record the extraction plan for maintainers moving selected work into the AssetOpsBench fork.
+workflow: upstream-contribution
 ---
 
 # Plan: extract docs/code from team repo into Alex's AOB fork

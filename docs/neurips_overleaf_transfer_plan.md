@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Guide the paper editors in transferring repository drafts into the Overleaf manuscript.
+workflow: submission
 ---
 
 # NeurIPS Overleaf Transfer Plan

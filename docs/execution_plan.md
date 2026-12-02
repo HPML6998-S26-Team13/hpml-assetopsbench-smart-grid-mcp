@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Record the team’s schedule, dependencies and delivery plan for project weeks two through five.
+workflow: project-planning
 ---
 
 # Execution Plan: W2-W5

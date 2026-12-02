@@ -7,6 +7,8 @@ created: 2026-04-28
 updated: 2026-05-06
 owner: Team 13
 scope: team-repo
+purpose: Explain the observed INT8 and KV-cache optimization status to serving maintainers.
+workflow: serving
 ---
 
 # Lane 2: INT8 + KV-Cache Optimization Status (`#29`, `#30`)

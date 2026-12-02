@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Give paper authors an outline for drafting the NeurIPS abstract.
+workflow: submission
 ---
 
 # NeurIPS Abstract Outline and Title Candidates

@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Explain the source grounding for scenarios SGT-021 through SGT-030 to scenario reviewers.
+workflow: scenario-authoring
 ---
 
 # Grounding Notes — Scenarios SGT-021 through SGT-030

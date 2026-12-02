@@ -3,6 +3,8 @@ status: active-reference
 scope: team-repo planning
 owner: Team 13
 canonical: true
+purpose: Record decisions and assignments from the May 6 team meeting for submission owners.
+workflow: report-week
 ---
 
 # May 6, 2026 | HPML Final Project - Team 13 Final Sync

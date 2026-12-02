@@ -8,6 +8,8 @@ updated: 2026-05-26
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Provide the presentation team with a slide-by-slide draft of the final talk.
+workflow: presentation
 ---
 
 # Final Presentation Deck Draft

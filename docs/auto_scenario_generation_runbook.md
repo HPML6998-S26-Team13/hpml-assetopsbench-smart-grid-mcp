@@ -8,6 +8,8 @@ updated: 2026-05-31
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Guide scenario authors through generating and reviewing a candidate batch.
+workflow: scenario-authoring
 ---
 
 # Auto-scenario generation runbook (`#2`)

@@ -5,6 +5,8 @@ owner: Team 13
 canonical: false
 updated: 2026-12-01
 superseded_by: ../deliverables/SmartGridBench_Final_Paper.pdf
+purpose: Preserve the working IEEE class-report draft for readers tracing the final manuscript.
+workflow: report-week
 ---
 
 # IEEE Class Final Report Draft

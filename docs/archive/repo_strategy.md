@@ -7,6 +7,8 @@ created: 2026-04-06
 updated: 2026-04-18
 owner: Team 13
 scope: team-repo
+purpose: Record how the team originally divided work and documentation among repositories.
+workflow: project-archive
 ---
 
 # Repository Strategy

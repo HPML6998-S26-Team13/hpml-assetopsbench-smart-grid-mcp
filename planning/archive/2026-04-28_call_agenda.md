@@ -4,6 +4,8 @@ scope: team-repo historical planning
 owner: Team 13
 canonical: false
 notes: "Historical meeting artifact; current task truth lives in GitHub Issues/Projects and active docs."
+purpose: Record the project topics prepared for the April 28 team meeting.
+workflow: team-coordination
 ---
 
 # Team 13 Call - April 28, 2026 (Tuesday, 2:45 PM ET)

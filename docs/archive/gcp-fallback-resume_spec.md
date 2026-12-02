@@ -7,6 +7,8 @@ created: 2026-05-03
 updated: 2026-05-03
 owner: Team 13
 scope: team-repo
+purpose: Give implementers the recovery and resume requirements for the GCP fallback.
+workflow: infrastructure
 ---
 
 # Spec: GCP fallback resume and artifact recovery

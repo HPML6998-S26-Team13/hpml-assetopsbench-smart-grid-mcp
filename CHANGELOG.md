@@ -3,6 +3,8 @@ status: canonical-index
 scope: team-repo
 owner: Team 13
 canonical: true
+purpose: Help maintainers trace changes to the benchmark, tooling and published documentation.
+workflow: maintenance
 ---
 
 # Changelog

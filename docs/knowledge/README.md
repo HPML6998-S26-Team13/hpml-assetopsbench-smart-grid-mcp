@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Point scenario authors to guidance on grounding and expected answers.
+workflow: scenario-authoring
 ---
 
 # Generated Scenario Knowledge

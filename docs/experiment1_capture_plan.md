@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Specify the captures operators need for the MCP transport-overhead comparison.
+workflow: benchmarking
 ---
 
 # Experiment 1 Capture Plan

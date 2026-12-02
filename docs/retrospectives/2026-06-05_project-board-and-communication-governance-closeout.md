@@ -22,6 +22,8 @@ session-label: "FND: Coordination and AaT Review"
 invocation-context: "session-closeout: closeable"
 session-lifecycle: closeable
 session-closeout-note: .agent-sessions/closed/session-closeout-019d697e-964d-7302-8114-6e243f1d69b7.md
+purpose: Record project-board and communication lessons for future team coordinators.
+workflow: coordination
 ---
 
 # Project Board And Communication Governance Closeout - 2026-06-05

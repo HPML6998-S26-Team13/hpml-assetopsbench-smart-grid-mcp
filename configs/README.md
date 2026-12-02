@@ -3,6 +3,8 @@ status: canonical-index
 scope: team-repo
 owner: Team 13
 canonical: true
+purpose: Help operators choose the configuration file for an experiment run.
+workflow: experiment-setup
 ---
 
 # configs/

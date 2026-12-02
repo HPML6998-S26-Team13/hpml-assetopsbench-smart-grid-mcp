@@ -3,6 +3,8 @@ status: canonical-index
 scope: team-repo
 owner: Team 13
 canonical: true
+purpose: Show experimenters where each benchmark cell stores raw measurements and run metadata.
+workflow: benchmarking
 ---
 
 # benchmarks/

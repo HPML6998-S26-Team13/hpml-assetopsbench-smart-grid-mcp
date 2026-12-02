@@ -5,6 +5,8 @@ scope: team-repo report build provenance
 owner: Team 13
 canonical: true
 updated: 2026-12-01
+purpose: Help slide and report editors find provenance notes for generated drafts.
+workflow: presentation
 ---
 
 # Build Notes

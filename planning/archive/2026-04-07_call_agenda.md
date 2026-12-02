@@ -3,6 +3,8 @@ status: archived
 scope: team-repo archive
 owner: Team 13
 canonical: false
+purpose: Record the topics prepared for the April 7 team meeting.
+workflow: team-coordination
 ---
 
 # Team 13 Call — April 7, 2026 (Tuesday, 2:45 PM ET)

@@ -16,6 +16,8 @@ sources:
 related:
   - docs/knowledge-base/learnings/2026-06-05_coordination-cascade.md
   - docs/experiment1_capture_plan.md
+purpose: Help operators check runtime requirements before an Agent-as-Tool smoke test.
+workflow: infrastructure
 ---
 
 # AaT Smoke Runtime Preflight Before GPU Launch

@@ -7,6 +7,8 @@ created: 2026-04-29
 updated: 2026-05-06
 owner: Team 13
 scope: team-repo
+purpose: Explain vLLM replay and warmup observations to performance analysts.
+workflow: profiling
 ---
 
 # vLLM replay-phase analysis

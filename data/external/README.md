@@ -3,6 +3,8 @@ status: canonical-index
 scope: team-repo
 owner: Team 13
 canonical: true
+purpose: Help data maintainers identify external datasets used to check transformer realism.
+workflow: data-preparation
 ---
 
 # data/external/

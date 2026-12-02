@@ -4,6 +4,8 @@ scope: team-repo report artifact
 owner: Team 13
 canonical: false
 notes: "Superseded by realism_statistical_v1; kept for comparison."
+purpose: Record the initial synthetic DGA realism assessment for reviewers comparing validation methods.
+workflow: data-validation
 ---
 
 # DGA Statistical Realism Report

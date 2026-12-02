@@ -8,6 +8,8 @@ updated: 2026-06-05
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Help contributors locate the runbooks, designs and evidence maintained by the team.
+workflow: project-navigation
 ---
 
 # Documentation Index

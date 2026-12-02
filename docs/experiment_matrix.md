@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Explain the experiment cells and conditions for follow-up runs to experiment designers.
+workflow: experiment-planning
 ---
 
 # Experiment Matrix and Follow-On Conditions

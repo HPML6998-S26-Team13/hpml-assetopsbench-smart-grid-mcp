@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Give paper authors a common source for descriptions of the experimental methodology.
+workflow: report-week
 ---
 
 # Methodology Fact Pack — SmartGridBench

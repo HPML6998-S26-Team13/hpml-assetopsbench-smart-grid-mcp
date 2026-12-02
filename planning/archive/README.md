@@ -3,6 +3,8 @@ status: archive-index
 scope: team-repo historical planning
 owner: Team 13
 canonical: false
+purpose: Help teammates find earlier agendas, meeting records and retired planning material.
+workflow: project-archive
 ---
 
 # Planning Archive

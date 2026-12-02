@@ -8,6 +8,8 @@ updated: 2026-05-11
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Show analysts how to identify and trace the evidence used in paper-facing comparisons.
+workflow: evidence-management
 ---
 
 # Evidence Registry

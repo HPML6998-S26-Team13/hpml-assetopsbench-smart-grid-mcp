@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Give cluster operators a concise Slurm command reference.
+workflow: infrastructure
 ---
 
 # Slurm Cheatsheet

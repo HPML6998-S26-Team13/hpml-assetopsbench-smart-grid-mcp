@@ -3,6 +3,8 @@ status: archived
 scope: team-repo archive
 owner: Team 13
 canonical: false
+purpose: Record the work specifications that clarified responsibilities for project contributors.
+workflow: project-planning
 ---
 
 # SmartGridBench Task Specs

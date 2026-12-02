@@ -5,6 +5,8 @@ scope: team-repo historical reports
 owner: Team 13
 canonical: false
 updated: 2026-12-01
+purpose: Help readers distinguish archived report and slide drafts from their successors.
+workflow: project-archive
 ---
 
 # Reports Archive

@@ -4,6 +4,8 @@ scope: team-repo historical planning
 owner: Team 13
 canonical: false
 notes: "Historical post-meeting plan; current task truth lives in GitHub Issues/Projects and active docs."
+purpose: Give workstream owners the actions agreed after the April 28 meetings.
+workflow: project-planning
 ---
 
 # Apr 28 Post-Meeting Action Plan

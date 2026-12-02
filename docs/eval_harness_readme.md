@@ -8,6 +8,8 @@ updated: 2026-05-10
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Help benchmark operators set up and run the evaluation harness and its judge.
+workflow: evaluation
 ---
 
 # Evaluation Harness Runbook (Local Windows + WatsonX)

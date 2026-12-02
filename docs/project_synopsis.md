@@ -8,6 +8,8 @@ updated: 2026-05-31
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Introduce the team’s research questions and benchmark design to project readers.
+workflow: project-overview
 ---
 
 # Project Synopsis -- Cold Start Guide

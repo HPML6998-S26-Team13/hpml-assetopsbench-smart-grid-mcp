@@ -23,6 +23,8 @@ session-label: "FND: Failure Taxonomy Polarity"
 invocation-context: "session-closeout: closeable"
 session-lifecycle: closeable
 session-closeout-note: .agent-sessions/closed/session-closeout-01a0d213-8b18-72e3-8433-04aa02fd7b44.md
+purpose: Explain the failure-taxonomy polarity repair to analysts checking historical labels.
+workflow: failure-analysis
 ---
 
 # Failure Taxonomy Polarity Repair Closeout - 2026-09-24

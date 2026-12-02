@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Help paper authors report the Python runtime versions used for the experiments.
+workflow: report-week
 ---
 
 # Methods-section disclosure: Python interpreter version skew across cells

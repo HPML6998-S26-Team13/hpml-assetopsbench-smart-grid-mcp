@@ -7,6 +7,8 @@ created: 2026-04-05
 updated: 2026-05-06
 owner: Team 13
 scope: team-repo
+purpose: Preserve the team’s detailed midpoint notes for readers tracing the class report.
+workflow: report-week
 ---
 
 # Mid-Point Progress Report (Long-form notes) -- Team 13 / District 1101

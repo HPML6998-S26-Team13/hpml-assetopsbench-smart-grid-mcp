@@ -7,6 +7,8 @@ created: 2026-04-05
 updated: 2026-05-06
 owner: Team 13
 scope: team-repo
+purpose: Document the team’s original compute requirements and resource allocation plan.
+workflow: infrastructure
 ---
 
 # Compute Plan

@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Explain hardware and runtime discrepancies to readers comparing experiment environments.
+workflow: infrastructure
 ---
 
 # Compute Environment Discrepancies

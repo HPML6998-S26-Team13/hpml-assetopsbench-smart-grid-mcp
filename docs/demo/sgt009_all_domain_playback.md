@@ -14,6 +14,8 @@ model: Llama-3.1-8B-Instruct
 presentation: SmartGridBench HPML final presentation
 scenario_id: SGT-009
 source: archived trajectory + archived WatsonX judge log
+purpose: Provide presenters with a recorded SGT-009 demonstration across all four tool domains.
+workflow: presentation
 ---
 
 # SGT-009 All-Domain Demo Playback

@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: false
+purpose: Help readers locate superseded designs, runbooks and historical project notes.
+workflow: project-archive
 ---
 
 # Docs Archive

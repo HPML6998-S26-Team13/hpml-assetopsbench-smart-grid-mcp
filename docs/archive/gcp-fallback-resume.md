@@ -7,6 +7,8 @@ created: 2026-05-03
 updated: 2026-05-03
 owner: Team 13
 scope: team-repo
+purpose: Record the plan for recovering GCP jobs and their artifacts for cluster operators.
+workflow: infrastructure
 ---
 
 # Plan: harden GCP fallback resume and artifact recovery

@@ -7,6 +7,8 @@ created: 2026-04-29
 updated: 2026-05-06
 owner: Team 13
 scope: team-repo
+purpose: Specify the extraction phases and checks for contributors preparing the upstream changes.
+workflow: upstream-contribution
 ---
 
 # Spec: extraction from team repo into Alex's AOB fork

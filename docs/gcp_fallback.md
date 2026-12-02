@@ -8,6 +8,8 @@ updated: 2026-05-10
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Guide operators through the fallback procedure when experiments need to run on GCP.
+workflow: infrastructure
 ---
 
 # GCP Fallback Setup

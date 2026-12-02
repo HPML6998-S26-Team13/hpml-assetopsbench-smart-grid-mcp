@@ -3,6 +3,8 @@ status: canonical-index
 scope: team-repo
 owner: Team 13
 canonical: true
+purpose: Direct analysts to curated benchmark metrics and figures that can be reproduced.
+workflow: analysis
 ---
 
 # results/

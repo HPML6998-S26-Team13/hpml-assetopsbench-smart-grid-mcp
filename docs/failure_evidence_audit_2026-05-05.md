@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Record the May 5 audit of the failure evidence table for analysts checking its provenance.
+workflow: failure-analysis
 ---
 
 # Failure-evidence audit — 2026-05-05

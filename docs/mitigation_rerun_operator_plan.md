@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Guide benchmark operators through the reruns planned to fill mitigation evidence gaps.
+workflow: mitigation
 ---
 
 # Mitigation Rerun Operator Plan

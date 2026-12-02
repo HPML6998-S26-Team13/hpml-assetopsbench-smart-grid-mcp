@@ -7,6 +7,8 @@ created: 2026-04-10
 updated: 2026-05-11
 owner: Team 13
 scope: team-repo
+purpose: Define the scope and acceptance checks for contributors implementing the review repairs.
+workflow: maintenance
 ---
 
 # Cross-Repo Review Remediation Spec

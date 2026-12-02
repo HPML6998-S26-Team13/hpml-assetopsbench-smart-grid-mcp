@@ -7,6 +7,8 @@ created: 2026-04-10
 updated: 2026-05-11
 owner: Team 13
 scope: team-repo
+purpose: Explain the cross-repository review findings and proposed repairs to maintainers.
+workflow: maintenance
 ---
 
 # Cross-Repo Review Remediation Plan

@@ -8,6 +8,8 @@ updated: 2026-05-10
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Specify the direct and MCP runner design for developers maintaining the Agent-as-Tool cells.
+workflow: implementation
 ---
 
 # Design — `scripts/aat_runner.py` (Cells A + B)

@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Help documentation authors locate the images used in the project guides.
+workflow: project-navigation
 ---
 
 # docs/images/

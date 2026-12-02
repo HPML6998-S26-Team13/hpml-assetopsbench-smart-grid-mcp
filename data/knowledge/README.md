@@ -3,6 +3,8 @@ status: canonical-index
 scope: team-repo
 owner: Team 13
 canonical: true
+purpose: Direct scenario authors to the structured standards material used to ground scenarios.
+workflow: scenario-authoring
 ---
 
 # data/knowledge/

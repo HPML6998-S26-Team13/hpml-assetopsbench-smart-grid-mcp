@@ -8,6 +8,8 @@ updated: 2026-05-26
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Guide presenters through the sequence, timing and delivery of the final talk.
+workflow: presentation
 ---
 
 # Final Presentation Run of Show

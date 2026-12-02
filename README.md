@@ -3,6 +3,8 @@ status: canonical-index
 scope: team-repo
 owner: Team 13
 canonical: true
+purpose: Introduce readers to SmartGridBench and direct them to its code, results and submitted work.
+workflow: project-overview
 ---
 
 # HPML Final Project: MCP-Based Industrial Agent Benchmarking for Smart Grid Operations
@@ -333,7 +335,7 @@ No results from this work are reported in this repository yet.
 
 ### Preprint
 
-The NeurIPS-based arXiv v1 was submitted to arXiv on 2026-11-30 under temporary submission number `submit/8422708`. No public arXiv identifier or URL is available yet; this README will link the preprint after it is indexed.
+The NeurIPS-based arXiv v1 was submitted to arXiv on 2026-11-30 under Wei Alexander Xin's account (wax1@columbia.edu). No public arXiv identifier or URL is available yet; this README will link the preprint after it is indexed.
 
 ### Errata
 
@@ -417,7 +419,7 @@ The NeurIPS-based arXiv v1 was submitted to arXiv on 2026-11-30 under temporary 
 | Sun May 10 | CourseWorks final report and package submitted |
 | Mon May 11 | IBM AssetOpsBench PR #292 opened |
 | Sep 2026 | NeurIPS submission not accepted; revised manuscript submitted for double-blind review |
-| Nov 30, 2026 | NeurIPS-based arXiv v1 submitted to arXiv (temporary submission number `submit/8422708`; no public identifier or URL yet) |
+| Nov 30, 2026 | NeurIPS-based arXiv v1 submitted to arXiv on 2026-11-30 under Wei Alexander Xin's account (wax1@columbia.edu). No public identifier or URL yet. |
 
 ### References and Resources
 

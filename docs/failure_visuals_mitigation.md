@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Help analysts prepare failure figures and relate the observed patterns to mitigations.
+workflow: failure-analysis
 ---
 
 # Failure Visuals + Mitigation Plan for `#64`

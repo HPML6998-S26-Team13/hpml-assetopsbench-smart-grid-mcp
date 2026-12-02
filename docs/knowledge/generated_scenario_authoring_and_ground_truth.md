@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Explain how authors should ground generated scenarios and establish the expected results.
+workflow: scenario-authoring
 ---
 
 # Generated-Scenario Authoring and Ground-Truth Contract

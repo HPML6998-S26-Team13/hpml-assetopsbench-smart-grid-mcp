@@ -3,6 +3,8 @@ status: canonical-index
 scope: team-repo
 owner: Team 13
 canonical: true
+purpose: Introduce developers to the MCP servers and the tool domains they expose.
+workflow: implementation
 ---
 
 # mcp_servers/

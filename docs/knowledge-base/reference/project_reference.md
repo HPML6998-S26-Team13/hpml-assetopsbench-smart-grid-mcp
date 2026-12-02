@@ -9,6 +9,8 @@ owner: Team 13
 scope: project
 project: hpml-assetopsbench-smart-grid-mcp
 canonical: true
+purpose: Give contributors a reference for the project’s scope, organization and terminology.
+workflow: project-overview
 ---
 
 # Project Reference

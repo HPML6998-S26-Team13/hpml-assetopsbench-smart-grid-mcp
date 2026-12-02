@@ -23,6 +23,8 @@ session-label: "FND: Coordination and AaT Review"
 invocation-context: "session-closeout: closeable"
 session-lifecycle: closeable
 session-closeout-note: .agent-sessions/closed/session-closeout-019d697e-964d-7302-8114-6e243f1d69b7.md
+purpose: Record lessons about project coordination and shared notes for future maintainers.
+workflow: coordination
 ---
 
 # Coordination Protocol And Repo Memory Closeout - 2026-06-05

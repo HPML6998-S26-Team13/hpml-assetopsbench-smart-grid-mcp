@@ -8,6 +8,8 @@ updated: 2026-05-10
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Help slide editors locate the final visuals and trace each one to its source.
+workflow: presentation
 ---
 
 # Final Presentation Visual Assets

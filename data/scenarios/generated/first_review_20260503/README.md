@@ -3,6 +3,8 @@ status: canonical-index
 scope: team-repo
 owner: Team 13
 canonical: true
+purpose: Help reviewers inspect the May 3 generated batch and understand its eligibility limits.
+workflow: scenario-validation
 ---
 
 # `first_review_20260503` — INSPECTION-ONLY BATCH

@@ -5,6 +5,8 @@ scope: team-repo superseded CourseWorks exports
 owner: Team 13
 canonical: false
 updated: 2026-12-01
+purpose: Help readers identify earlier CourseWorks exports and find their replacements.
+workflow: submission
 ---
 
 # Archived CourseWorks exports

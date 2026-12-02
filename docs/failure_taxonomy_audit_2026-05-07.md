@@ -7,6 +7,8 @@ created: 2026-05-07
 updated: 2026-05-07
 owner: Team 13
 scope: team-repo
+purpose: Document the stratified manual audit for reviewers interpreting the failure taxonomy.
+workflow: failure-analysis
 ---
 
 # Failure taxonomy hand-audit — stratified sample (#194)

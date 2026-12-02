@@ -3,6 +3,8 @@ status: canonical-index
 scope: team-repo
 owner: Team 13
 canonical: true
+purpose: Explain the scenario collection and its conventions to benchmark authors.
+workflow: scenario-authoring
 ---
 
 # data/scenarios/

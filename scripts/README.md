@@ -3,6 +3,8 @@ status: canonical-index
 scope: team-repo
 owner: Team 13
 canonical: true
+purpose: Help contributors find the entry points for running, validating and analyzing the benchmark.
+workflow: infrastructure
 ---
 
 # scripts/

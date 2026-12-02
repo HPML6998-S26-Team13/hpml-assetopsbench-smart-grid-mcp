@@ -3,6 +3,8 @@ status: active-reference
 scope: team-repo planning
 owner: Team 13
 canonical: true
+purpose: Set the discussion topics for the team’s May 6 submission-readiness meeting.
+workflow: report-week
 ---
 
 # Team 13 Final-Submission Sync - May 6, 2026

@@ -5,6 +5,8 @@ scope: team-repo CourseWorks deliverables
 owner: Team 13
 canonical: true
 updated: 2026-12-01
+purpose: Point graders and teammates to the final CourseWorks presentation and report exports.
+workflow: submission
 ---
 
 # CourseWorks Deliverables

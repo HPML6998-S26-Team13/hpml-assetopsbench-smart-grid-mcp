@@ -3,6 +3,8 @@ status: archived
 scope: team-repo archive
 owner: Team 13
 canonical: false
+purpose: Preserve the April 16 team meeting decisions and follow-up work for teammates.
+workflow: team-coordination
 ---
 
 # Apr 16, 2026 | HPML Final Project - Team 13 Sync

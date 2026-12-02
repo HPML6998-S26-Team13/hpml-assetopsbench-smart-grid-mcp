@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Give analysts a common set of metrics for comparing failures before and after mitigation.
+workflow: failure-analysis
 ---
 
 # Before/After Metric Pack for `#36`

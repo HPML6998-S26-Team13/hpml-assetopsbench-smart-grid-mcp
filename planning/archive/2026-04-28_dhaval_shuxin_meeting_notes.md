@@ -4,6 +4,8 @@ scope: team-repo historical planning
 owner: Team 13
 canonical: false
 notes: "Historical mentor-call artifact; current task truth lives in GitHub Issues/Projects and active docs."
+purpose: Preserve the April 28 mentor feedback for teammates acting on that guidance.
+workflow: mentor-coordination
 ---
 
 # Apr 28, 2026 | SmartGridBench with Dhaval Patel and Shuxin Lin

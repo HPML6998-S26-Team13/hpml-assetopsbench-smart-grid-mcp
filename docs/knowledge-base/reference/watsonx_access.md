@@ -9,6 +9,8 @@ owner: Team 13
 scope: project
 project: hpml-assetopsbench-smart-grid-mcp
 canonical: true
+purpose: Guide authorized operators through configuring access to watsonx.
+workflow: infrastructure
 ---
 
 # WatsonX.ai Access

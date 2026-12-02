@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Provide the paper authors with a working scaffold for the NeurIPS manuscript.
+workflow: submission
 ---
 
 # NeurIPS Draft Scaffold

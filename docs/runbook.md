@@ -8,6 +8,8 @@ updated: 2026-05-31
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Guide teammates and reviewers through reproducing the benchmark from the repository.
+workflow: reproduction
 ---
 
 # Runbook

@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Specify the recovery and adjudication steps for contributors implementing the mitigation ladder.
+workflow: mitigation
 ---
 
 # Recovery and Adjudication Mitigation Spec

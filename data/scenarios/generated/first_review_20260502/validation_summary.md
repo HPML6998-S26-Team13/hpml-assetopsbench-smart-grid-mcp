@@ -3,6 +3,8 @@ status: canonical
 scope: team-repo
 owner: Team 13
 canonical: true
+purpose: Record the May 2 batch validation results for scenario reviewers.
+workflow: scenario-validation
 ---
 
 # Validation Summary

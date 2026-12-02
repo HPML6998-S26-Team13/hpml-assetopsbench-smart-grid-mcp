@@ -3,6 +3,8 @@ status: canonical-index
 scope: team-repo
 owner: Team 13
 canonical: true
+purpose: Help analysts locate the evidence retrieved from the final GCP A100 runs.
+workflow: benchmarking
 ---
 
 # GCP A100 Final Evidence Pullback

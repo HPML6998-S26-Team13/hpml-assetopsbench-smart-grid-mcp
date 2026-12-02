@@ -8,6 +8,8 @@ updated: 2026-05-10
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Help the submitting authors assemble and check the NeurIPS submission packet.
+workflow: submission
 ---
 
 # NeurIPS 2026 Submission Packet

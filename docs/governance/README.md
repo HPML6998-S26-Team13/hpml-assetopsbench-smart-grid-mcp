@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Point maintainers to the governance records used by the team.
+workflow: project-navigation
 ---
 
 # docs/governance/

@@ -3,6 +3,8 @@ status: canonical
 scope: team-repo
 owner: Team 13
 canonical: true
+purpose: Record the comparison with real DGA data and its limitations for benchmark reviewers.
+workflow: data-validation
 ---
 
 # DGA Statistical Realism Report

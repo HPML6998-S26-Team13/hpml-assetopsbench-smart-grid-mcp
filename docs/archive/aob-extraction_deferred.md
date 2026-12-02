@@ -7,6 +7,8 @@ created: 2026-04-29
 updated: 2026-05-11
 owner: Team 13
 scope: team-repo
+purpose: Help maintainers track items deferred during the AssetOpsBench extraction.
+workflow: upstream-contribution
 ---
 
 # AOB extraction: deferred-items registry

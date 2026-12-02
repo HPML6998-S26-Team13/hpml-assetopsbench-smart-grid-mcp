@@ -3,6 +3,8 @@ status: canonical-index
 scope: team-repo
 owner: Team 13
 canonical: true
+purpose: Explain the intentionally invalid fixtures to contributors testing scenario validation.
+workflow: scenario-validation
 ---
 
 # data/scenarios/negative_checks/

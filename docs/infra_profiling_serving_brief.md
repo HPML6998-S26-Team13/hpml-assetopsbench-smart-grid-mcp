@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Give report authors verified facts about the infrastructure, serving stack and profiling results.
+workflow: report-week
 ---
 
 # Infrastructure / Profiling / Serving Brief (`#43`)

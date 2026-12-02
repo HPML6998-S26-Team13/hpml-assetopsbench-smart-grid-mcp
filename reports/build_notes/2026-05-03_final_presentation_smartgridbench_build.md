@@ -3,6 +3,8 @@ status: canonical
 scope: team-repo
 owner: Team 13
 canonical: true
+purpose: Record how the May 3 PowerPoint draft was built for editors tracing its sources.
+workflow: presentation
 ---
 
 # Final Presentation PPTX Draft Build Notes

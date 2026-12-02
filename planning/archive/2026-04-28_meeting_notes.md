@@ -4,6 +4,8 @@ scope: team-repo historical planning
 owner: Team 13
 canonical: false
 notes: "Historical meeting artifact; current task truth lives in GitHub Issues/Projects and active docs."
+purpose: Preserve the April 28 team meeting decisions and follow-up work for teammates.
+workflow: team-coordination
 ---
 
 # Apr 28, 2026 | HPML Final Project - Team 13 Sync

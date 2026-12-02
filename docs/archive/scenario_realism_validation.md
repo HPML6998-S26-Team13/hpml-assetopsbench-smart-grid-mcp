@@ -7,6 +7,8 @@ created: 2026-04-11
 updated: 2026-05-06
 owner: Team 13
 scope: team-repo
+purpose: Record the checks the team used to assess smart-grid scenario realism.
+workflow: scenario-validation
 ---
 
 # Smart Grid Scenario Realism Validation Note

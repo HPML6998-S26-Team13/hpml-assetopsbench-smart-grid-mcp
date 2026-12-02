@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Help developers locate implementation specifications and their design context.
+workflow: project-navigation
 ---
 
 # Specs

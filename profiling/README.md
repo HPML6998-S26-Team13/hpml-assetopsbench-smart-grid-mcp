@@ -3,6 +3,8 @@ status: canonical-index
 scope: team-repo
 owner: Team 13
 canonical: true
+purpose: Guide performance analysts to the profiler scripts, capture methods and outputs.
+workflow: profiling
 ---
 
 # profiling/

@@ -5,6 +5,8 @@ scope: team-repo report artifacts
 owner: Team 13
 canonical: true
 updated: 2026-12-01
+purpose: Help graders and teammates locate the submitted papers, report drafts and their provenance.
+workflow: submission
 ---
 
 # reports/
@@ -25,8 +27,7 @@ material live in [`../docs/`](../docs/); historical planning records live in
 | [`2026-04-06_midpoint_submission.pdf`](2026-04-06_midpoint_submission.pdf) | Apr 6, 2026 · PDF, 5 pages | HPML midpoint report submitted through CourseWorks. |
 | [`SmartOpsBench_NeurIPS_2026.pdf`](SmartOpsBench_NeurIPS_2026.pdf) | May 7, 2026 · PDF, 16 pages | NeurIPS 2026 paper submission. The submission was not selected; the submitted PDF is preserved unchanged. |
 
-SmartGridBench was submitted to arXiv on 2026-11-30 (temporary number
-`submit/8422708`). A public identifier has yet to be assigned.
+SmartGridBench was submitted to arXiv on 2026-11-30 under Wei Alexander Xin's account (wax1@columbia.edu). There is no public identifier or URL yet.
 The submission source package is maintained outside this directory.
 
 ## Current report and drafts

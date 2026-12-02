@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Guide the report authors in adapting the NeurIPS draft to the IEEE class report.
+workflow: report-week
 ---
 
 # Final Report Back-Port Scaffold

@@ -3,6 +3,8 @@ status: canonical-index
 scope: team-repo planning
 owner: Team 13
 canonical: true
+purpose: Help teammates locate meeting records and the current project tracking surfaces.
+workflow: project-planning
 ---
 
 # Planning Index

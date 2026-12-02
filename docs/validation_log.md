@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Give reviewers a record of serving, benchmark and profiling checks with supporting evidence.
+workflow: validation
 ---
 
 # Validation Log

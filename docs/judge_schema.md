@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Explain judge score fields to analysts reading per-scenario evaluation results.
+workflow: evaluation
 ---
 
 # Judge Output Schema

@@ -25,6 +25,8 @@ session-label: "AUX: PR 120 Review"
 invocation-context: "session-closeout: closeable"
 session-lifecycle: closeable
 session-closeout-note: .agent-sessions/closed/session-closeout-019c9b63-eab9-79f2-8bd4-012355957959.md
+purpose: Record the notebook review findings from pull request 120 for future notebook maintainers.
+workflow: analysis
 ---
 
 # PR 120 Notebook Review Closeout - 2026-06-09

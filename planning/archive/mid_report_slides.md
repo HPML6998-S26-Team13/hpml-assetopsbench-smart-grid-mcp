@@ -3,6 +3,8 @@ status: archived
 scope: team-repo archive
 owner: Team 13
 canonical: false
+purpose: Give the team draft slide content for assembling the class midpoint report.
+workflow: report-week
 ---
 
 # Mid-Point Report -- Slide Content

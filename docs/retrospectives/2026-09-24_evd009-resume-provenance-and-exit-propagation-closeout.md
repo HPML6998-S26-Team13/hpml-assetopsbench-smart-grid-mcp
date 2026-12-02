@@ -23,6 +23,8 @@ session-label: "FND: Guard resume provenance and exits"
 invocation-context: "session-closeout: closeable"
 session-lifecycle: closeable
 session-closeout-note: .agent-sessions/closed/session-closeout-01a0d213-f261-71d1-ad9c-39a09bf4b316.md
+purpose: Record the fixes to resume provenance and failure propagation for experiment operators.
+workflow: infrastructure
 ---
 
 # EVD-009 Resume Provenance And Exit Propagation Closeout - 2026-09-24

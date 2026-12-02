@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Explain to evaluators how the project assesses generated scenarios for Problem Statement B.
+workflow: evaluation
 ---
 
 # PS B Evaluation Methodology

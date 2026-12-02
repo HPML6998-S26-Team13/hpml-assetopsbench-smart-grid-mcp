@@ -8,6 +8,8 @@ updated: 2026-05-10
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Give the paper and slide authors evidence for describing the scenarios, evaluation and judge.
+workflow: report-week
 ---
 
 # Content brief — Scenarios + Eval + Judge

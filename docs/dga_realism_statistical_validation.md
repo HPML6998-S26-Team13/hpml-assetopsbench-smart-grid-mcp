@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Define the statistical checks reviewers use to compare synthetic and real DGA records.
+workflow: data-validation
 ---
 
 # DGA Statistical Realism Validation

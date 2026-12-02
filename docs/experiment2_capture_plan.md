@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Specify the captures operators need for the orchestration comparison.
+workflow: benchmarking
 ---
 
 # Experiment 2 Capture Plan

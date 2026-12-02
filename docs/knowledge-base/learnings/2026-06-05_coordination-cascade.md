@@ -16,6 +16,8 @@ sources:
 related:
   - docs/knowledge-base/learnings/2026-06-05_aat-smoke-runtime-preflight.md
   - /Users/wax/coding/ai-coding-agents/docs/knowledge-base/learnings/2026-05-29_multi-initiative-session-closeout-inventory.md
+purpose: Explain the coordination handoff sequence to project maintainers.
+workflow: coordination
 ---
 
 # Coordination Cascade For Long Multi-Agent Projects

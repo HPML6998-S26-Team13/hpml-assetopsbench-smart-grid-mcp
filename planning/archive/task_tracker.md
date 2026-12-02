@@ -3,6 +3,8 @@ status: archived
 scope: team-repo archive
 owner: Team 13
 canonical: false
+purpose: Map the original workstreams and parent issues for readers tracing project assignments.
+workflow: project-planning
 ---
 
 # SmartGridBench Task Tracker

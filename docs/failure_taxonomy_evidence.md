@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Give reviewers the classification rules and evidence used to assign failure categories.
+workflow: failure-analysis
 ---
 
 # Failure Taxonomy + Evidence Table for `#35`

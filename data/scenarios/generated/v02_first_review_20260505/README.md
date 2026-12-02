@@ -3,6 +3,8 @@ status: canonical-index
 scope: team-repo
 owner: Team 13
 canonical: true
+purpose: Help reviewers inspect the May 5 batch produced with the revised generation prompt.
+workflow: scenario-validation
 ---
 
 # `v02_first_review_20260505` — INSPECTION-ONLY BATCH (prompt v0.2 evaluation)

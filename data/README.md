@@ -3,6 +3,8 @@ status: canonical-index
 scope: team-repo
 owner: Team 13
 canonical: true
+purpose: Introduce contributors to the transformer dataset and its preparation pipeline.
+workflow: data-preparation
 ---
 
 # data/

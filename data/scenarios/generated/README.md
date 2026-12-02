@@ -3,6 +3,8 @@ status: canonical-index
 scope: team-repo
 owner: Team 13
 canonical: true
+purpose: Show scenario authors where the generator writes candidate batches.
+workflow: scenario-authoring
 ---
 
 # Generated Smart Grid scenario batches

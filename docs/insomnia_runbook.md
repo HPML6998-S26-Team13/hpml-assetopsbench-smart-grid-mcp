@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Guide cluster users through setup and troubleshooting on Columbia’s Insomnia system.
+workflow: infrastructure
 ---
 
 # Insomnia Runbook

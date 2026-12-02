@@ -3,6 +3,8 @@ status: canonical-index
 scope: team-repo
 owner: Team 13
 canonical: true
+purpose: Help analysts choose the notebooks for data exploration, latency and orchestration comparisons.
+workflow: analysis
 ---
 
 # notebooks/

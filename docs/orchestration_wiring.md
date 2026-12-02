@@ -8,6 +8,8 @@ updated: 2026-05-07
 owner: Team 13
 scope: team-repo
 canonical: true
+purpose: Show runner maintainers how the orchestration paths connect and which paths are runnable.
+workflow: implementation
 ---
 
 # Orchestration Wiring

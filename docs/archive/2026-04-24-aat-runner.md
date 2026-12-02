@@ -7,6 +7,8 @@ created: 2026-04-24
 updated: 2026-05-06
 owner: Team 13
 scope: team-repo
+purpose: Record the implementation plan for the direct and MCP Agent-as-Tool runners for maintainers.
+workflow: implementation
 ---
 
 # AaT Runner (Cells A + B) Implementation Plan

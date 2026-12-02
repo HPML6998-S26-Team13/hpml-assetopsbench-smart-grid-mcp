@@ -7,6 +7,8 @@ created: 2026-05-03
 updated: 2026-05-06
 owner: Team 13
 scope: team-repo
+purpose: Help contributors compare the draft upstream pull request descriptions before review.
+workflow: upstream-contribution
 ---
 
 # AOB #27 Pre-read Notes — IBM Upstream PR Body Pair Session

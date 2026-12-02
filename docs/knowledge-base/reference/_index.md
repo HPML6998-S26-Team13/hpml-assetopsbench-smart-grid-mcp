@@ -9,6 +9,8 @@ owner: Team 13
 scope: project
 project: hpml-assetopsbench-smart-grid-mcp
 canonical: true
+purpose: Help contributors find reference entries in the project knowledge base.
+workflow: project-navigation
 ---
 
 # Reference Docs
