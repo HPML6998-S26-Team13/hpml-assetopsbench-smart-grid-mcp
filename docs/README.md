@@ -14,7 +14,7 @@ workflow: project-navigation
 
 # Documentation Index
 
-Living, authored documentation for the SmartGridBench project. Everything in this directory is a doc that **evolves** with the project - domain background, setup guides, architecture notes, methodology. Historical planning records live in [../planning/archive/](../planning/archive/); current task truth lives in GitHub Issues / Projects and active docs. Frozen deliverables (shipped PDFs, slide decks) live in [../reports/](../reports/). Historical supporting notes that are no longer live move into [archive/](archive/). Lower-churn class / mentor / setup references now live under [knowledge-base/reference/](knowledge-base/reference/). Durable closeouts and extracted lessons live under [retrospectives/](retrospectives/) and [knowledge-base/](knowledge-base/).
+Living, authored documentation for the SmartGridBench project. Everything in this directory is a doc that **evolves** with the project - domain background, setup guides, architecture notes, methodology. Historical planning records live in [../planning/archive/](../planning/archive/); current task truth lives in GitHub Issues / Projects and active docs. Submitted PDFs and final slide decks live in [../deliverables/](../deliverables/); working and analytic reports live in [../reports/](../reports/). Historical supporting notes that are no longer live move into [archive/](archive/). Lower-churn class / mentor / setup references now live under [knowledge-base/reference/](knowledge-base/reference/). Durable closeouts and extracted lessons live under [retrospectives/](retrospectives/) and [knowledge-base/](knowledge-base/).
 
 ## Document index
 
@@ -72,7 +72,8 @@ Living, authored documentation for the SmartGridBench project. Everything in thi
 - [../results/README.md](../results/README.md) - Derived metrics / figures contract.
 - [../profiling/README.md](../profiling/README.md) - Profiling capture workflow and wrappers.
 - [../planning/](../planning/) - Index for historical meeting agendas, working notes, and planning snapshots under [../planning/archive/](../planning/archive/). Current task state now lives in the [GitHub Project](https://github.com/orgs/HPML6998-S26-Team13/projects/1/views/1); historical tracker/spec snapshots live in [../planning/archive/task_tracker.md](../planning/archive/task_tracker.md) and [../planning/archive/task_specs.md](../planning/archive/task_specs.md).
-- [../reports/](../reports/) - Frozen deliverables (mid-point submission PDF, proposal PDFs, draft archive).
+- [../deliverables/](../deliverables/) - Submitted PDFs and final CourseWorks exports.
+- [../reports/](../reports/) - Working and analytic reports, including statistical-realism reports and the IEEE draft.
 - [governance/](governance/) - Small repo-truth governance artifacts, starting with the model/runtime registry for local vLLM and WatsonX naming/pinning.
 
 ## Conventions
@@ -82,7 +83,7 @@ Living, authored documentation for the SmartGridBench project. Everything in thi
 - **Cross-reference other docs by relative path** - e.g. [compute plan](archive/compute_plan.md), not absolute URLs. Keeps the repo portable.
 - **Low-churn reference docs live under `knowledge-base/reference/`** - class requirements, mentor guidance, and setup references that change less often should live there rather than crowding the top-level index.
 - **Paper-ready content (LaTeX) lives here** - finished paper sections can be dropped into Overleaf as `.tex` files. Don't mix draft and final in the same file; use git history for versions.
-- **No shipped deliverables here** - if it's a frozen PDF/PPTX/Keynote export that was submitted or emailed, it belongs in `../reports/`, not `docs/`.
+- **No shipped deliverables here** - if it's a frozen PDF/PPTX/Keynote export that was submitted or emailed, it belongs in `../deliverables/`, not `docs/`.
 - **No active planning artifacts here** - historical planning records live in
   `../planning/archive/`; agent-coordination surfaces are no longer part of this
   team repo's documentation tree.

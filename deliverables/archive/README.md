@@ -1,22 +1,19 @@
 ---
 type: index
 status: archive-index
-scope: team-repo superseded CourseWorks exports
+scope: team-repo superseded presentation drafts
 owner: Team 13
 canonical: false
 updated: 2026-12-01
-purpose: Help readers identify earlier CourseWorks exports and find their replacements.
+purpose: Help readers identify earlier presentation drafts and find their replacements.
 workflow: submission
 ---
 
-# Archived CourseWorks exports
+# Archived presentation drafts
 
-These files are the earlier Team 13-named exports included in PR #202. They are
-preserved for provenance and are not the final May 10 CourseWorks package. The
-current package is indexed in [`../README.md`](../README.md).
+The two editable decks below predate the [final CourseWorks presentation](../SmartGridBench-Final-Presentation.pdf). The [draft guide](presentation-drafts.md) and [build notes](../build_notes/README.md) document their provenance. Earlier Team13-named exports are available in the [original PR #202 package](https://github.com/HPML6998-S26-Team13/hpml-assetopsbench-smart-grid-mcp/tree/024a6bb7c7e15a0095fed5c2f7fe6241f7039635/deliverables).
 
 | File | Format | Disposition |
 |---|---|---|
-| [`Team13_HPML_Final_Report.pdf`](Team13_HPML_Final_Report.pdf) | PDF | Earlier report export; superseded by [`../SmartGridBench_Final_Paper.pdf`](../SmartGridBench_Final_Paper.pdf). |
-| [`Team13_HPML_Final_Presentation.pdf`](Team13_HPML_Final_Presentation.pdf) | PDF | Earlier presentation export; superseded by [`../SmartGridBench-Final-Presentation.pdf`](../SmartGridBench-Final-Presentation.pdf). |
-| [`Team13_HPML_Final_Presentation.pptx`](Team13_HPML_Final_Presentation.pptx) | PowerPoint | Earlier editable presentation export; superseded by [`../SmartGridBench-Final-Presentation.pptx`](../SmartGridBench-Final-Presentation.pptx). |
+| [`2026-04-02_midpoint_draft.pptx`](2026-04-02_midpoint_draft.pptx) | PowerPoint | Superseded editable midpoint-report deck; see the [draft guide](presentation-drafts.md). |
+| [`2026-05-03_final_presentation_smartgridbench_draft.pptx`](2026-05-03_final_presentation_smartgridbench_draft.pptx) | PowerPoint | Superseded editable final-presentation draft; see the [draft guide](presentation-drafts.md). |

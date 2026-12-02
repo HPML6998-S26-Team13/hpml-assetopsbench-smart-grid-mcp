@@ -4,7 +4,7 @@ slug: final-presentation-deck
 type: reference
 status: live
 created: 2026-05-02
-updated: 2026-05-26
+updated: 2026-12-01
 owner: Team 13
 scope: team-repo
 canonical: true
@@ -23,7 +23,7 @@ This is the first reviewable slide-by-slide deck draft for the HPML final
 presentation. The Markdown remains the source-of-truth story scaffold so
 teammates and reviewers can comment on claims and wording, while the May 3
 editable PPTX build is archived at
-`reports/archive/2026-05-03_final_presentation_smartgridbench_draft.pptx`.
+[`../deliverables/archive/2026-05-03_final_presentation_smartgridbench_draft.pptx`](../deliverables/archive/2026-05-03_final_presentation_smartgridbench_draft.pptx).
 
 Production companion: `docs/final_presentation_run_of_show.md`.
 
@@ -36,10 +36,10 @@ PR status callout, and a timed dry run.
 
 | Artifact | Status | Notes |
 |---|---|---|
-| `reports/archive/2026-05-03_final_presentation_smartgridbench_draft.pptx` | archived | 12-slide editable PPTX; dark technical visual system; superseded/invalidated after final submission. |
+| [`../deliverables/archive/2026-05-03_final_presentation_smartgridbench_draft.pptx`](../deliverables/archive/2026-05-03_final_presentation_smartgridbench_draft.pptx) | archived | 12-slide editable PPTX; dark technical visual system; superseded/invalidated after final submission. |
 | Final HPML template rebuild | pending | Rebuild from this 13-slide scaffold into the required class template before submission. |
 | Layout QA | pass with warnings | Artifact-tool checker: 0 errors / 7 padding or tight-text warnings; visual contact sheet reviewed. |
-| Build provenance | documented | `reports/build_notes/2026-05-03_final_presentation_smartgridbench_build.md` records the one-off artifact-tool command, integrity checks, and warning inventory. |
+| Build provenance | documented | [`../deliverables/build_notes/2026-05-03_final_presentation_smartgridbench_build.md`](../deliverables/build_notes/2026-05-03_final_presentation_smartgridbench_build.md) records the one-off artifact-tool command, integrity checks, and warning inventory. |
 | Scenario slide | current | 36 paper-grade canonical scenarios + 5 negative fixtures define the evaluated corpus (31 hand-authored + 5 promoted generated); repo currently has 61 scenario files because PR #199 added 25 post-submission stretch scenarios that are not in paper claims; result tables remain scoped to the 31-scenario post-PR175 floor unless explicitly refreshed. |
 | Mitigation slide | current | PR #198 landed the post-PR175 before/after rows; keep the claim to mixed effects, not universal lift. |
 

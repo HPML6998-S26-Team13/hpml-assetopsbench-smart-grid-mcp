@@ -5,30 +5,21 @@ scope: team-repo report artifacts
 owner: Team 13
 canonical: true
 updated: 2026-12-01
-purpose: Help graders and teammates locate the submitted papers, report drafts and their provenance.
-workflow: submission
+purpose: Help contributors locate working reports and historical report drafts.
+workflow: analysis
 ---
 
 # reports/
 
-This directory indexes frozen proposal, midpoint, and conference-paper exports,
-the current statistical-realism report, and a superseded IEEE report draft.
-Submitted or emailed PDFs are historical records; do not replace them in place.
-CourseWorks final report and presentation artifacts live in
-[`../deliverables/`](../deliverables/README.md). Living documentation and source
-material live in [`../docs/`](../docs/); historical planning records live in
+This directory holds working and analytic report material: statistical-realism
+reports and a superseded IEEE report draft. Submitted proposal, midpoint,
+conference-paper, and CourseWorks PDFs are indexed in
+[`../deliverables/`](../deliverables/README.md) and remain historical records;
+do not replace them in place. Living documentation and source material live in
+[`../docs/`](../docs/); historical planning records live in
 [`../planning/archive/`](../planning/archive/).
 
-## Submitted and shared reports
-
-| File | Date and format | Status and provenance |
-|---|---|---|
-| [`2026-04-02_proposal.pdf`](2026-04-02_proposal.pdf) | Apr 2, 2026 · PDF, 6 pages | Team 13 research proposal, frozen from the team Overleaf project and emailed to mentor Dr. Dhaval Patel. |
-| [`2026-04-06_midpoint_submission.pdf`](2026-04-06_midpoint_submission.pdf) | Apr 6, 2026 · PDF, 5 pages | HPML midpoint report submitted through CourseWorks. |
-| [`SmartOpsBench_NeurIPS_2026.pdf`](SmartOpsBench_NeurIPS_2026.pdf) | May 7, 2026 · PDF, 16 pages | NeurIPS 2026 paper submission. The submission was not selected; the submitted PDF is preserved unchanged. |
-
-SmartGridBench was submitted to arXiv on 2026-11-30 under Wei Alexander Xin's account (wax1@columbia.edu). There is no public identifier or URL yet.
-The submission source package is maintained outside this directory.
+The NeurIPS-based preprint was submitted to arXiv on 2026-11-30 under Wei Alexander Xin's account (wax1@columbia.edu). It is public as [arXiv:2612.00963v1](https://arxiv.org/abs/2612.00963v1). The team [deliverables index](../deliverables/README.md) links the May NeurIPS submission.
 
 ## Current report and drafts
 
@@ -40,9 +31,10 @@ The submission source package is maintained outside this directory.
 
 ## Archive
 
-[`archive/README.md`](archive/README.md) inventories superseded proposal,
-midpoint, and presentation drafts. [`build_notes/README.md`](build_notes/README.md)
-indexes the presentation draft's provenance record.
+[`archive/README.md`](archive/README.md) inventories the superseded proposal
+and midpoint PDF drafts. The editable presentation drafts are indexed in
+[`../deliverables/archive/presentation-drafts.md`](../deliverables/archive/presentation-drafts.md),
+with build provenance in [`../deliverables/build_notes/README.md`](../deliverables/build_notes/README.md).
 
 ## Conventions
 

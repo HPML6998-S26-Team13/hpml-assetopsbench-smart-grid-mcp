@@ -14,6 +14,7 @@ Current task truth lives in GitHub Issues/Projects and the authored docs under `
 ## Current Contents
 
 - [`archive/`](archive/) — historical agendas, prep docs, meeting notes, and action plans. Use these for reconstructing discussion history, not for current PR/issue state.
+- Presentation-draft history is indexed in [`../deliverables/archive/presentation-drafts.md`](../deliverables/archive/presentation-drafts.md); rendered artifacts and provenance live under `deliverables/`.
 
 ## Policy
 

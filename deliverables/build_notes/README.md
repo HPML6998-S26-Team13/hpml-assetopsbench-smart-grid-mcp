@@ -1,7 +1,7 @@
 ---
 type: index
 status: canonical-index
-scope: team-repo report build provenance
+scope: team-repo deliverable build provenance
 owner: Team 13
 canonical: true
 updated: 2026-12-01
@@ -11,7 +11,7 @@ workflow: presentation
 
 # Build Notes
 
-One-off provenance notes for generated report/deck artifacts. These notes explain how an artifact was produced and what warnings or integrity checks accompanied the build.
+One-off provenance notes for generated deliverable artifacts. These notes explain how an artifact was produced and what warnings or integrity checks accompanied the build.
 
 | Artifact | Build note |
 |---|---|

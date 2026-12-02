@@ -4,7 +4,7 @@ slug: final-presentation-run-of-show
 type: reference
 status: canonical
 created: 2026-05-03
-updated: 2026-05-26
+updated: 2026-12-01
 owner: Team 13
 scope: team-repo
 canonical: true
@@ -23,7 +23,7 @@ already has slide-by-slide content; this file turns it into a presentation plan
 with timing, proof objects, and final build gates.
 
 Archived May 3 editable PPTX draft:
-`reports/archive/2026-05-03_final_presentation_smartgridbench_draft.pptx`.
+[`../deliverables/archive/2026-05-03_final_presentation_smartgridbench_draft.pptx`](../deliverables/archive/2026-05-03_final_presentation_smartgridbench_draft.pptx).
 It was a reviewable build, not the final submitted deck.
 
 ## Presentation Goal

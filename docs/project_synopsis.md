@@ -179,7 +179,7 @@ Completed:
 - Data pipeline scripts plus tracked public-safe processed datasets landed (`data/processed/`: synthetic asset metadata, DGA records, failure modes, fault records, RUL labels, sensor readings for 20 transformers) while restricted-source Kaggle joins remain a local benchmarking path
 - MCP server skeletons landed for all four domains (IoT, FMSR, TSFM, WO) on a shared base class with substantive domain logic (IEC 60599 Rogers Ratio DGA analysis, RUL forecast + z-score anomaly detection + OLS trend, work-order CRUD)
 - Paper-ready `docs/data_pipeline.tex` section drafted
-- **Mid-point report submitted** to Courseworks on Monday April 6 (see `reports/2026-04-06_midpoint_submission.pdf`)
+- **Mid-point report submitted** to Courseworks on Monday April 6 (see `deliverables/2026-04-06_midpoint_submission.pdf`)
 - GitHub Projects reset as the canonical planning surface, with weekly iterations, workstream parent issues, and delivery-gate milestones
 
 Landed on canonical history during Week 2:

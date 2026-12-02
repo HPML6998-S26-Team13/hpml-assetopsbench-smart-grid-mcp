@@ -190,8 +190,9 @@ Results below are from the frozen class report and NeurIPS paper (experiment cod
 ├── docs/                         # Living authored documentation - see docs/README.md
 │   └── knowledge-base/reference/               #   Lower-churn class / mentor / setup reference docs
 ├── planning/                     # Meeting agendas + working notes
-└── reports/                      # Build notes, historical submissions, and report work products - see reports/README.md
-    └── archive/                  #   Superseded drafts
+├── reports/                      # Statistical reports and report drafts - see reports/README.md
+├── deliverables/                 # Submitted PDFs and final CourseWorks exports - see deliverables/README.md
+│   └── archive/                  #   Superseded presentation drafts
 ```
 
 ## 5. Reproducibility Instructions
@@ -308,7 +309,7 @@ Each stage reports a fixed evidence cohort, so numbers from different stages sho
 
 ### (a) NeurIPS 2026 Evaluations & Datasets submission (May 7, 2026)
 
-- **Artifact:** [`reports/SmartOpsBench_NeurIPS_2026.pdf`](reports/SmartOpsBench_NeurIPS_2026.pdf) (anonymous 16-page submission; the paper is titled "SmartGridBench", the filename is historical).
+- **Artifact:** [`deliverables/SmartOpsBench_NeurIPS_2026.pdf`](deliverables/SmartOpsBench_NeurIPS_2026.pdf) (anonymous 16-page submission; the paper is titled "SmartGridBench", the filename is historical).
 - **Corpus frozen at submission:** 36 validated scenarios (31 hand-authored + 5 promoted from generated candidates) and 5 negative schema fixtures.
 - **Claims:** on the 31-scenario × 5-trial core matrix, MCP Agent-as-Tool did not improve judged quality over direct tool calls (57/155 vs 67/155 judge passes), and Plan-Execute-family orchestration raised judged quality at higher latency (Verified Plan-Execute 86/155). A separate six-scenario A100 cohort measured latency. Evidence floor: 2,420 judged trajectories.
 - **Outcome:** not accepted (September 2026).
@@ -335,7 +336,7 @@ No results from this work are reported in this repository yet.
 
 ### Preprint
 
-The NeurIPS-based arXiv v1 was submitted to arXiv on 2026-11-30 under Wei Alexander Xin's account (wax1@columbia.edu). No public arXiv identifier or URL is available yet; this README will link the preprint after it is indexed.
+The NeurIPS-based arXiv v1 was submitted to arXiv on 2026-11-30 under Wei Alexander Xin's account (wax1@columbia.edu). The [21-page preprint is available on arXiv](https://arxiv.org/abs/2612.00963v1).
 
 ### Errata
 
@@ -356,7 +357,7 @@ The NeurIPS-based arXiv v1 was submitted to arXiv on 2026-11-30 under Wei Alexan
 - [x] Data pipeline + tracked public-safe processed datasets landed (`data/processed/` with synthetic asset metadata, DGA records, failure modes, fault records, RUL labels, and sensor readings - development-ready and safe to publish)
 - [x] MCP server skeletons landed for all four domains (IoT, FMSR, TSFM, WO) on a shared base class with substantive domain logic (IEC 60599 Rogers Ratio DGA analysis, RUL forecast, anomaly detection, work-order CRUD)
 - [x] `docs/data_pipeline.tex` paper section drafted
-- [x] **Mid-point report submitted** (`reports/2026-04-06_midpoint_submission.pdf`) to Courseworks on Mon Apr 6
+- [x] **Mid-point report submitted** (`deliverables/2026-04-06_midpoint_submission.pdf`) to Courseworks on Mon Apr 6
 
 **Week 2 (landed on canonical history):**
 - [x] GitHub Projects reset as the canonical planning surface, with weekly iterations, workstream parent issues, and delivery-gate milestones
@@ -419,7 +420,7 @@ The NeurIPS-based arXiv v1 was submitted to arXiv on 2026-11-30 under Wei Alexan
 | Sun May 10 | CourseWorks final report and package submitted |
 | Mon May 11 | IBM AssetOpsBench PR #292 opened |
 | Sep 2026 | NeurIPS submission not accepted; revised manuscript submitted for double-blind review |
-| Nov 30, 2026 | NeurIPS-based arXiv v1 submitted to arXiv on 2026-11-30 under Wei Alexander Xin's account (wax1@columbia.edu). No public identifier or URL yet. |
+| Nov 30, 2026 | NeurIPS-based arXiv v1 submitted to arXiv on 2026-11-30 under Wei Alexander Xin's account (wax1@columbia.edu). [arXiv:2612.00963v1](https://arxiv.org/abs/2612.00963v1). |
 
 ### References and Resources
 
@@ -457,7 +458,7 @@ If citing the course project, use the final report:
 
 > A. Bhandari, A. Fan, T. Rathod, and W. A. Xin. "SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations." COMS E6998 High Performance Machine Learning Final Project, Columbia University, Spring 2026.
 
-A preprint citation and public link will be added once arXiv indexes the paper and assigns a public identifier.
+For the preprint, cite Wei Alexander Xin, Akshat Bhandari, Aaron Fan, and Tanisha Rathod. “SmartGridBench: MCP-Based Industrial Agent Benchmarking for Smart Grid Transformer Operations.” 2026. [arXiv:2612.00963](https://arxiv.org/abs/2612.00963).
 
 ### Contact
 

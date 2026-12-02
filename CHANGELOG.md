@@ -10,6 +10,23 @@ workflow: maintenance
 # Changelog
 
 
+## 2026-12-01
+
+### Changed
+
+- Moved the superseded May 3 final-presentation PPTX draft and the midpoint PPTX
+  draft into `deliverables/archive/`, with build notes in `deliverables/build_notes/`.
+  Preserved the dated draft guide at
+  `deliverables/archive/presentation-drafts.md` and updated all navigation.
+- Relocated the superseded report export from the team deliverables archive
+  after verifying its retained counterpart. The current CourseWorks report is
+  [`deliverables/SmartGridBench_Final_Paper.pdf`](deliverables/SmartGridBench_Final_Paper.pdf).
+- Moved the proposal, midpoint, and NeurIPS submitted PDFs from `reports/`
+  to `deliverables/`, updating the indexes and historical references. Removed
+  the two [PR #202](https://github.com/HPML6998-S26-Team13/hpml-assetopsbench-smart-grid-mcp/pull/202) presentation exports after verifying their retained historical
+  copies; the PR reference remains historical.
+
+
 ## 2026-11-14
 
 ### Fixed
@@ -107,9 +124,8 @@ workflow: maintenance
 
 ### Changed
 
-- Archived the superseded May 3 final-presentation PPTX draft under
-  `reports/archive/2026-05-03_final_presentation_smartgridbench_draft.pptx`
-  and updated report/deck provenance references to the archive path.
+- Archived the superseded May 3 final-presentation PPTX draft at its current
+  path, `deliverables/archive/2026-05-03_final_presentation_smartgridbench_draft.pptx`, and updated report/deck provenance references.
 
 ## 2026-05-11
 
@@ -263,8 +279,8 @@ workflow: maintenance
   context-closeout batch manifests, and IAP artifact pullback with idempotent
   judge score merging.
 - Added the first editable final-presentation PPTX draft, now archived at
-  `reports/archive/2026-05-03_final_presentation_smartgridbench_draft.pptx`,
-  plus a `reports/build_notes/` provenance note, and refreshed the #44 deck
+  `deliverables/archive/2026-05-03_final_presentation_smartgridbench_draft.pptx`, and its provenance note in
+  `deliverables/build_notes/`, and refreshed the #44 deck
   docs / report inventory to record the May 3 build status, layout QA result, and
   remaining scenario, mitigation, and dry-run gates. Refs #44; issue remains
   open.

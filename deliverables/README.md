@@ -1,28 +1,35 @@
 ---
 type: index
 status: canonical-index
-scope: team-repo CourseWorks deliverables
+scope: team-repo submitted PDFs and CourseWorks deliverables
 owner: Team 13
 canonical: true
 updated: 2026-12-01
-purpose: Point graders and teammates to the final CourseWorks presentation and report exports.
+purpose: Help readers locate the proposal, midpoint report, NeurIPS paper and final CourseWorks package.
 workflow: submission
 ---
 
-# CourseWorks Deliverables
+# Submission deliverables
 
-This directory holds the final files intended for the COMS E6998 CourseWorks submission.
+This directory indexes submitted PDFs and holds the final files intended for the COMS E6998 CourseWorks submission. Earlier proposal and midpoint submissions and the NeurIPS paper export are preserved here alongside the final CourseWorks package.
 
 > The report and presentation were submitted through CourseWorks on May 10,
 > 2026; the package closeout is recorded in Team 13 issue #192.
 
 ## Contents
 
+### Submitted files
+
+- [`2026-04-02_proposal.pdf`](2026-04-02_proposal.pdf) — Apr 2, 2026, six-page research proposal frozen from the team Overleaf project and emailed to the mentor.
+- [`2026-04-06_midpoint_submission.pdf`](2026-04-06_midpoint_submission.pdf) — Apr 6, 2026, five-page HPML midpoint report submitted through CourseWorks.
+- [`SmartOpsBench_NeurIPS_2026.pdf`](SmartOpsBench_NeurIPS_2026.pdf) — May 7, 2026, 16-page NeurIPS 2026 submission; not selected. The historical filename is retained and the submitted PDF remains unchanged.
 - [`SmartGridBench-Final-Presentation.pptx`](SmartGridBench-Final-Presentation.pptx) — final presentation deck source.
 - [`SmartGridBench-Final-Presentation.pdf`](SmartGridBench-Final-Presentation.pdf) — final presentation PDF export.
 - [`SmartGridBench_Final_Paper.pdf`](SmartGridBench_Final_Paper.pdf) — IEEE-format final report.
-- [`archive/README.md`](archive/README.md) — superseded Team 13-named exports
-  from the earlier PR #202 package, retained for traceability.
+- [`archive/README.md`](archive/README.md) — superseded editable presentation drafts.
+- [`archive/presentation-drafts.md`](archive/presentation-drafts.md) — guide to
+  older editable presentation drafts, with provenance in
+  [`build_notes/README.md`](build_notes/README.md).
 
 ## Provenance and regeneration
 
@@ -73,9 +80,10 @@ This directory preserves the final report and presentation exports held in the
 team repository. Do not substitute a later or differently rendered file for an
 existing submitted artifact.
 
-The archived PR #202 exports are listed in
-[`archive/README.md`](archive/README.md). They are not the final CourseWorks
-submission files.
+The earlier Team 13-named exports included in [PR #202](https://github.com/HPML6998-S26-Team13/hpml-assetopsbench-smart-grid-mcp/pull/202) are historical PR
+contents; they were removed from this repository after comparison with the
+retained historical copies. The current archive index lists only the two
+editable presentation drafts.
 
 ## Submission checklist
 
