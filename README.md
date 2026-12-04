@@ -77,7 +77,7 @@ single-knob ablation. Runs are linked to W&B where captured.
 | Component | Project implementation |
 |---|---|
 | Actor model | Llama-3.1-8B-Instruct served through vLLM on A100 GPUs |
-| Hosted top-ups | Llama-3.3-70B-Instruct via IBM watsonx (separate sample sizes; not pooled with the 8B matrix) |
+| Hosted 70B runs | Llama-3.3-70B-Instruct via IBM watsonx: 435 judged trials (315 in the initial seven-cell run, plus 120 top-up trials on the four Plan-Execute cells); reported separately from the 8B matrix |
 | Outcome judge | Llama-4-Maverick-17B-128E-Instruct (fp8) via IBM watsonx, 6-dimension rubric (`scripts/judge_trajectory.py`) |
 | In-loop verifier | In Verified Plan-Execute cells, the actor model itself checks intermediate tool results; this is separate from the outcome judge |
 | Application | Industrial smart-grid transformer-maintenance extension of AssetOpsBench |
@@ -112,7 +112,7 @@ memory reduction. We optionally compare against Llama-3.3-70B (AssetOpsBench's d
 via WatsonX API to assess scaling effects.
 
 *Selection rationale from April 2026. Early smoke tests ran on an Insomnia A6000; the reported
-experiments ran on A100 GPUs, and the hosted Llama-3.3-70B rows appear as separately sized top-ups.*
+experiments ran on A100 GPUs, and the hosted Llama-3.3-70B rows form a separately sized cohort (an initial run plus Plan-Execute top-ups).*
 
 ## 3. Final Results Summary
 
@@ -179,7 +179,7 @@ Results below are from the frozen class report and NeurIPS paper (experiment cod
 │   ├── cell_D/                   #   Optimized MCP + optimized serving bundle
 │   ├── cell_Y_plan_execute/      #   Plan-Execute (Y) and PE + Self-Ask (YS) runs
 │   ├── cell_Z_hybrid/            #   Verified PE (Z) and Verified PE + Self-Ask (ZS) runs (directory name is historical)
-│   └── cell_*70B/, other cell_*  #   Hosted-70B top-ups and follow-on ablations - see benchmarks/README.md
+│   └── cell_*70B/, other cell_*  #   Hosted-70B runs and follow-on ablations - see benchmarks/README.md
 │
 ├── configs/                      # Per-cell experiment .env files - see configs/README.md
 ├── tests/                        # pytest suite
