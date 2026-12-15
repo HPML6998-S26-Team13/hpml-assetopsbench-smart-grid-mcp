@@ -202,6 +202,8 @@ def forecast_rul(transformer_id: str, horizon_days: int = 30) -> dict:
     if subset.empty:
         return {"error": f"No RUL data found for '{transformer_id}'."}
 
+    if type(horizon_days) is not int:
+        return {"error": "horizon_days must be an integer."}
     if horizon_days < 0 or horizon_days > 365:
         return {
             "error": "horizon_days must be between 0 and 365.",
@@ -387,7 +389,7 @@ def trend_analysis(
 
     # Direction: stable if slope < 1% of mean per day
     mean_val = float(vals.mean())
-    rel_slope = abs(slope) / (mean_val + 1e-9)
+    rel_slope = abs(slope) / max(abs(mean_val), 1e-9)
     if rel_slope < 0.01:
         direction = "stable"
     elif slope > 0:

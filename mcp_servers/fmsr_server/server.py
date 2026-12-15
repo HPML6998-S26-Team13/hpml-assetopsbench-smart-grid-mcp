@@ -27,7 +27,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 import pandas as pd
 from mcp.server.fastmcp import FastMCP
 
-from mcp_servers.base import load_failure_modes, load_dga_records
+from mcp_servers.base import json_safe_record, load_failure_modes, load_dga_records
 
 mcp = FastMCP("smart-grid-fmsr")
 
@@ -189,8 +189,11 @@ def list_failure_modes() -> list[dict]:
         List of dicts with keys: failure_mode_id, name, severity, iec_code,
         key_gases, recommended_action.
     """
-    df = _get_failure_modes()
-    return df[
+    return _mode_records(_get_failure_modes())
+
+
+def _mode_records(df: pd.DataFrame) -> list[dict]:
+    records = df[
         [
             "failure_mode_id",
             "name",
@@ -200,6 +203,7 @@ def list_failure_modes() -> list[dict]:
             "recommended_action",
         ]
     ].to_dict(orient="records")
+    return [json_safe_record(row) for row in records]
 
 
 @mcp.tool()
@@ -223,16 +227,7 @@ def search_failure_modes(query: str) -> list[dict]:
         | df["iec_code"].str.lower().str.contains(q, na=False)
         | df["dga_label"].str.lower().str.contains(q, na=False)
     )
-    return df[mask][
-        [
-            "failure_mode_id",
-            "name",
-            "severity",
-            "iec_code",
-            "key_gases",
-            "recommended_action",
-        ]
-    ].to_dict(orient="records")
+    return _mode_records(df[mask])
 
 
 @mcp.tool()
@@ -252,8 +247,8 @@ def get_sensor_correlation(failure_mode_id: str) -> dict:
     row = df[df["failure_mode_id"] == failure_mode_id]
     if row.empty:
         return {"error": f"Failure mode '{failure_mode_id}' not found."}
-    r = row.iloc[0].to_dict()
-    r["key_gases"] = [g.strip() for g in r["key_gases"].split(",") if g.strip()]
+    r = json_safe_record(row.iloc[0].to_dict())
+    r["key_gases"] = [g.strip() for g in (r["key_gases"] or "").split(",") if g.strip()]
     return r
 
 
@@ -281,7 +276,7 @@ def get_dga_record(transformer_id: str) -> dict:
     if row.empty:
         return {"error": f"No DGA record found for '{transformer_id}'."}
     record = row.iloc[0].to_dict()
-    return {key: (None if pd.isna(value) else value) for key, value in record.items()}
+    return json_safe_record(record)
 
 
 @mcp.tool()
@@ -330,7 +325,7 @@ def analyze_dga(
             float(c2h4),
             float(c2h6),
         )
-    except (TypeError, ValueError) as exc:
+    except (TypeError, ValueError, OverflowError) as exc:
         return {"error": f"Gas values must be numeric: {exc}"}
     inputs = {
         "h2_ppm": h2,
@@ -339,20 +334,20 @@ def analyze_dga(
         "c2h4_ppm": c2h4,
         "c2h6_ppm": c2h6,
     }
-    negative_inputs = {name: value for name, value in inputs.items() if value < 0}
-    if negative_inputs:
-        return {
-            "error": "Gas concentrations must be non-negative.",
-            "invalid_inputs": negative_inputs,
-        }
-
     invalid_number_inputs = {
-        name: value for name, value in inputs.items() if not math.isfinite(value)
+        name: str(value) for name, value in inputs.items() if not math.isfinite(value)
     }
     if invalid_number_inputs:
         return {
             "error": "Gas concentrations must be finite numbers.",
             "invalid_inputs": invalid_number_inputs,
+        }
+
+    negative_inputs = {name: value for name, value in inputs.items() if value < 0}
+    if negative_inputs:
+        return {
+            "error": "Gas concentrations must be non-negative.",
+            "invalid_inputs": negative_inputs,
         }
 
     result = _rogers_ratio(h2, ch4, c2h2, c2h4, c2h6)

@@ -10,6 +10,17 @@ workflow: maintenance
 # Changelog
 
 
+## 2026-12-15
+
+### Fixed
+
+- Validate work-order updates before changing the order. Reject negative or
+  non-finite downtime and invalid row limits.
+- Return JSON-safe missing values and gas-input errors. Unitless sensor
+  readings use an empty unit string, consistent with the sensor list.
+- Classify trends relative to the magnitude of the mean so a rising series
+  below zero is no longer automatically labeled stable.
+
 ## 2026-12-01
 
 ### Changed

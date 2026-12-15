@@ -19,6 +19,7 @@ WO response contract for harness authors (see also #12):
     use unique transformer IDs per test to avoid cross-contamination.
 """
 
+import copy
 import sys
 from pathlib import Path
 
@@ -225,6 +226,30 @@ def test_update_work_order_invalid_status():
     assert "error" in result
 
 
+@pytest.mark.parametrize(
+    "status,priority", [("closed", "invalid"), ("invalid", "high")]
+)
+def test_update_work_order_rejected_mixed_update_preserves_entire_record(
+    status, priority
+):
+    wo = create_work_order("T-016", "Atomic update test")
+    wo_id = wo["work_order_id"]
+    update_work_order(wo_id, assigned_technician="TEC-01", note="Original note")
+    before = copy.deepcopy(wo_mod._work_orders)
+
+    result = update_work_order(
+        wo_id,
+        status=status,
+        priority=priority,
+        assigned_technician="TEC-02",
+        note="Rejected note",
+    )
+
+    assert "error" in result
+    assert wo_mod._work_orders == before
+    assert wo == before[wo_id]
+
+
 def test_update_work_order_missing_id():
     result = update_work_order("WO-DOESNOTEXIST", status="open")
     assert "error" in result
@@ -260,3 +285,14 @@ def test_estimate_downtime_invalid_severity():
 def test_estimate_downtime_records_fault_type():
     result = estimate_downtime("T-018", severity="high", fault_type="Arc Discharge")
     assert result["fault_type"] == "Arc Discharge"
+
+
+@pytest.mark.parametrize("hours", [-1, float("nan"), float("inf")])
+def test_invalid_downtime_cannot_create_order(hours):
+    result = create_work_order("T-001", "test", estimated_downtime_hours=hours)
+    assert "error" in result
+    assert not list_work_orders()
+
+
+def test_negative_fault_limit_rejected():
+    assert "error" in list_fault_records(limit=-1)[0]

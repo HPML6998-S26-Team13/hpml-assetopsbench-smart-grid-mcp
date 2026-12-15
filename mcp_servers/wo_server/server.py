@@ -23,6 +23,7 @@ Data source: data/processed/fault_records.csv (read-only history)
 
 from __future__ import annotations
 
+import math
 import sys
 import uuid
 from datetime import UTC, datetime
@@ -33,7 +34,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 import pandas as pd
 from mcp.server.fastmcp import FastMCP
 
-from mcp_servers.base import load_asset_metadata, load_fault_records
+from mcp_servers.base import json_safe_record, load_asset_metadata, load_fault_records
 
 mcp = FastMCP("smart-grid-wo")
 
@@ -53,10 +54,6 @@ _DOWNTIME_ESTIMATES = {
 
 _VALID_PRIORITIES = {"low", "medium", "high", "critical"}
 _VALID_STATUSES = {"open", "in_progress", "resolved", "closed"}
-
-
-def _normalize_record(record: dict) -> dict:
-    return {key: (None if pd.isna(value) else value) for key, value in record.items()}
 
 
 def _normalize_priority(priority: str | None) -> str | None:
@@ -112,6 +109,8 @@ def list_fault_records(
     Returns:
         List of fault record dicts.
     """
+    if type(limit) is not int or limit < 0:
+        return [{"error": "limit must be a non-negative integer."}]
     df = _get_fault_records()
 
     if transformer_id:
@@ -125,7 +124,7 @@ def list_fault_records(
         ]
 
     records = df.head(min(limit, 100)).to_dict(orient="records")
-    return [_normalize_record(record) for record in records]
+    return [json_safe_record(record) for record in records]
 
 
 @mcp.tool()
@@ -143,7 +142,7 @@ def get_fault_record(fault_id: str) -> dict:
     row = df[df["fault_id"] == fault_id]
     if row.empty:
         return {"error": f"Fault record '{fault_id}' not found."}
-    return _normalize_record(row.iloc[0].to_dict())
+    return json_safe_record(row.iloc[0].to_dict())
 
 
 @mcp.tool()
@@ -193,6 +192,16 @@ def create_work_order(
     if estimated_downtime_hours is None:
         est = _DOWNTIME_ESTIMATES.get(priority, _DOWNTIME_ESTIMATES["medium"])
         estimated_downtime_hours = est["typical"]
+    elif (
+        isinstance(estimated_downtime_hours, bool)
+        or not isinstance(estimated_downtime_hours, (int, float))
+        or estimated_downtime_hours < 0
+        or (
+            isinstance(estimated_downtime_hours, float)
+            and not math.isfinite(estimated_downtime_hours)
+        )
+    ):
+        return {"error": "estimated_downtime_hours must be finite and non-negative."}
 
     wo_id = f"WO-{uuid.uuid4().hex[:8].upper()}"
     wo = {
@@ -278,7 +287,6 @@ def update_work_order(
                 "error": f"Invalid status '{status}'. "
                 f"Must be one of: {sorted(_VALID_STATUSES)}"
             }
-        wo["status"] = status
 
     if priority is not None:
         if priority not in _VALID_PRIORITIES:
@@ -286,6 +294,10 @@ def update_work_order(
                 "error": f"Invalid priority '{priority}'. "
                 f"Must be one of: {sorted(_VALID_PRIORITIES)}"
             }
+
+    if status is not None:
+        wo["status"] = status
+    if priority is not None:
         wo["priority"] = priority
 
     if assigned_technician is not None:
@@ -325,6 +337,7 @@ def estimate_downtime(
         estimated_min_hours, estimated_max_hours, estimated_typical_hours,
         source.
     """
+    severity = _normalize_priority(severity)
     if severity not in _VALID_PRIORITIES:
         return {
             "error": f"Invalid severity '{severity}'. "
