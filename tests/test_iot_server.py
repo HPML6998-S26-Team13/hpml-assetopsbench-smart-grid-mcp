@@ -9,8 +9,11 @@ Covers:
     time-window filtering, limit clamping
 """
 
+import json
 import sys
 from pathlib import Path
+
+import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
@@ -149,6 +152,20 @@ def test_get_sensor_readings_happy_path():
         assert isinstance(row["timestamp"], str), "timestamp must be a string"
 
 
+@pytest.mark.parametrize("sensor_id", ["power_factor", "winding_temp_top_c"])
+def test_get_sensor_readings_units_are_strict_json_safe(sensor_id):
+    readings = get_sensor_readings("T-001", sensor_id, limit=5)
+    assert len(readings) == 5
+    assert json.loads(json.dumps(readings, allow_nan=False)) == readings
+    unit = next(
+        sensor["unit"]
+        for sensor in list_sensors("T-001")
+        if sensor["sensor_id"] == sensor_id
+    )
+    assert all(row["unit"] == unit for row in readings)
+    assert (unit == "") == (sensor_id == "power_factor")
+
+
 def test_get_sensor_readings_missing_transformer():
     result = get_sensor_readings("T-NONEXISTENT", "dga_h2_ppm")
     assert isinstance(result, list)
@@ -185,3 +202,17 @@ def test_get_sensor_readings_time_window():
     windowed = get_sensor_readings("T-001", sensor_id, start_time=start, end_time=end)
     assert isinstance(windowed, list)
     assert all(start <= r["timestamp"] <= end for r in windowed)
+
+
+def test_negative_reading_limit_rejected():
+    assert "error" in get_sensor_readings("T-001", "power_factor", limit=-1)[0]
+
+
+def test_nullable_asset_metadata_is_strict_json(monkeypatch):
+    import mcp_servers.iot_server.server as server
+
+    rows = server._get_metadata().copy()
+    rows.loc[rows["transformer_id"] == "T-001", "location"] = float("nan")
+    monkeypatch.setattr(server, "_metadata", rows)
+    assert get_asset_metadata("T-001")["location"] is None
+    json.dumps(list_assets(), allow_nan=False)

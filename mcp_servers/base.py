@@ -30,6 +30,11 @@ DATA_DIR = REPO_ROOT / "data" / "processed"
 # ---------------------------------------------------------------------------
 
 
+def json_safe_record(record: dict) -> dict:
+    """Map missing CSV cells to JSON null before returning a flat row."""
+    return {key: (None if pd.isna(value) else value) for key, value in record.items()}
+
+
 def load_asset_metadata() -> pd.DataFrame:
     """
     Load static asset metadata (transformer ID, location, manufacturer,

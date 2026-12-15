@@ -594,3 +594,18 @@ def test_trend_analysis_normalizes_timezone_aware_bounds():
     )
     assert "error" not in result
     assert result["num_readings"] >= 2
+
+
+def test_rising_series_with_negative_mean(monkeypatch):
+    import mcp_servers.tsfm_server.server as server
+
+    readings = pd.DataFrame(
+        {
+            "transformer_id": ["T-synthetic"] * 3,
+            "sensor_id": ["s"] * 3,
+            "timestamp": pd.date_range("2024-01-01", periods=3),
+            "value": [-6.0, -5.0, -4.0],
+        }
+    )
+    monkeypatch.setattr(server, "_readings", readings)
+    assert trend_analysis("T-synthetic", "s")["direction"] == "increasing"

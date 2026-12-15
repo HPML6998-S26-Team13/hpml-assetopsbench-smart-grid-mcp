@@ -266,3 +266,10 @@ def test_knowledge_profile_round_trips(iec_code, profile):
         f"got {result['iec_code']!r} (R1={result['r1_ch4_h2']:.3f}, "
         f"R2={result['r2_c2h2_c2h4']:.3f}, R3={result['r3_c2h4_c2h6']:.3f})"
     )
+
+
+@pytest.mark.parametrize("value", ["nan", "inf", "-1e400"])
+def test_nonfinite_gas_error_is_strict_json(value):
+    result = analyze_dga(value, 1, 2, 3, 4)
+    assert "error" in result
+    _json.dumps(result, allow_nan=False)
