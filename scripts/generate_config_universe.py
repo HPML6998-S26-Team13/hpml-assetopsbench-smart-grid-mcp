@@ -812,6 +812,8 @@ def write_readme(items: list[ConfigItem]) -> None:
         "scope: team-repo",
         "owner: Team 13",
         "canonical: true",
+        "purpose: Explain the generated experiment configurations and their coverage to benchmark operators.",
+        "workflow: experiment-setup",
         "---",
         "",
         "# Config Universe",
